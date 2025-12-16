@@ -3,26 +3,26 @@ Sum of 1st 100 no.s
 
 
 
-Private Sub clear_Click()
-output.Text = " "
-End Sub
-Private Sub exit_Click()
-Dim d As Variant
-d = MsgBox("do you want to exit", vbYesNo + vbQuestion, "thank you")
-If d = vbYes Then
-End
-Exit Sub
-End If
-End Sub
-Private Sub sum_Click()
-s = 0
-i = 1
-Do While i <= 100
-s = s + i
-i = i + 1
-Loop
-output.Text = s
-End Sub
+Private Sub clear_Click().                   
+output.Text = " ".                 
+End Sub.          
+Private Sub exit_Click().          
+Dim d As Variant.         
+d = MsgBox("do you want to exit",         vbYesNo + vbQuestion, "thank you").                   
+If d = vbYes Then.               
+End.             
+Exit Sub.                 
+End If.               
+End Sub.           
+Private Sub sum_Click().            
+s = 0.              
+i = 1.              
+Do While i <= 100.            
+s = s + i.            
+i = i + 1.          
+Loop.              
+output.Text = s.                  
+End Sub.         
 
 
 
