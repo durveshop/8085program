@@ -1,4 +1,4 @@
-Sum of 1st 100 no.s
+1. Sum of 1st 100 no.s
 
 
 
@@ -31,54 +31,53 @@ End Sub.
 
 
 
-result 
+2. result 
 
 
 
 
 
 
-Private Sub CLEAR_Click()
-Text1.Text = ""
-Text2.Text = ""
-Text3.Text = ""
-Text4.Text = ""
-Text5.Text = ""
-Text6.Text = ""
-avgvalue.Caption = ""
-valresult.Caption = ""
-End Sub
-Private Sub EXIT_Click()
-Dim d As Integer
-d = MsgBox("Do you want to exit", vbYesNo + vbQuestion, "Thank You")
-If d = vbYes Then
-End
-Else
-Exit Sub
-End If
-End Sub
-Private Sub result_Click()
-Dim t As Boolean
-t = True
-Dim m1, m2, m3, m4, m5, m6, avg As Variant
-m1 = Val(Text1.Text)
-m2 = Val(Text2.Text)
-m3 = Val(Text3.Text)
-m4 = Val(Text4.Text)
-m5 = Val(Text5.Text)
+Private Sub CLEAR_Click().                   
+Text1.Text = "".                   
+Text2.Text = "".                   
+Text3.Text = "".                   
+Text4.Text = "".                   
+Text5.Text = "".                   
+Text6.Text = "".                   
+avgvalue.Caption = "".                   
+valresult.Caption = "".                   
+End Sub.                   
+Private Sub EXIT_Click().                  
+Dim d As Integer.                   
+d = MsgBox("Do you want to exit",vbYesNo + vbQuestion, "Thank You").                   
+If d = vbYes Then.                   
+End.                   
+Else.                   
+Exit Sub.                   
+End If.                   
+End Sub.                   
+Private Sub result_Click().                   
+Dim t As Boolean.                   
+t = True.                   
+Dim m1, m2, m3, m4, m5, m6, avg As Variant.                   
+m1 = Val(Text1.Text).                   
+m2 = Val(Text2.Text).                   
+m3 = Val(Text3.Text).                   
+m4 = Val(Text4.Text).                   
+m5 = Val(Text5.Text).                   
 m6 = Val(Text6.Text)
-avg = (m1 + m2 + m3 + m4 + m5 + m6) / 6
-avgvalue = avg
-Select Case t
-Case m1 < 40 Or m2 < 40 Or m3 < 40 Or m4 < 40 Or m5 < 40 Or m6 < 40
-valresult.Caption = "Fail"
-Case avg >= 40 And avg < 60 And m1 >= 40 And m2 >= 40 And m3 >= 40 And m4 >= 40 And m5 >= 40 And 
-m6 >= 40
-valresult.Caption = "II-Class"
-Case avg >= 60
-valresult.Caption = "I-Class"
-End Select
-End Sub
+avg = (m1 + m2 + m3 + m4 + m5 + m6) / 6.                   
+avgvalue = avg.                   
+Select Case t.                   
+Case m1 < 40 Or m2 < 40 Or m3 < 40 Or m4 < 40 Or m5 < 40 Or m6 < 40.                   
+valresult.Caption = "Fail".                   
+Case avg >= 40 And avg < 60 And m1 >= 40 And m2 >= 40 And m3 >= 40 And m4 >= 40 And m5 >= 40 And m6 >= 40
+valresult.Caption = "II-Class".                   
+Case avg >= 60.                   
+valresult.Caption = "I-Class".                   
+End Select.                   
+End Sub.                   
 
 
 
@@ -86,46 +85,46 @@ End Sub
 
 
 
-Area and circumference 
+3. Area and circumference 
 
 
 
 
-Private Sub AREA_Click()
-Dim a As Double
-If shape.Text = "CIRCLE" Then
-a = 3.14 * CDbl(RADIUS.Text) * CDbl(RADIUS.Text)
-MsgBox ("Area of the circle is = " & a)
-Else
-a = CDbl(LENGTH.Text) * CDbl(BREADTH.Text)
-MsgBox ("Area of the rectangle is = " & a)
-End If
-End Sub
-Private Sub EXIT_Click()
-Dim d As Variant
-d = MsgBox("Do you want to exit", vbYesNo + vbQuestion, "Thank You")
-If d = vbYes Then
-End
-Exit Sub
-End If
-End Sub
-Private Sub shape_Click()
-If shape.Text = "CIRCLE" Then
-RADIUS.Visible = True
-Label2.Visible = True
-Label3.Visible = False
-Label4.Visible = False
-LENGTH.Visible = False
-BREADTH.Visible = False
-ElseIf shape.Text = "RECTANGLE" Then
-RADIUS.Visible = False
-Label2.Visible = False
-Label3.Visible = True
-Label4.Visible = True
-LENGTH.Visible = True
-BREADTH.Visible = True
-End If
-End Sub
+Private Sub AREA_Click().                   
+Dim a As Double.                   
+If shape.Text = "CIRCLE" Then.                   
+a = 3.14 * CDbl(RADIUS.Text) * CDbl(RADIUS.Text).                   
+MsgBox ("Area of the circle is = " & a).                   
+Else.                   
+a = CDbl(LENGTH.Text) * CDbl(BREADTH.Text).                   
+MsgBox ("Area of the rectangle is = " & a).                   
+End If.                   
+End Sub.                   
+Private Sub EXIT_Click().                   
+Dim d As Variant.                   
+d = MsgBox("Do you want to exit", vbYesNo + vbQuestion, "Thank You").                   
+If d = vbYes Then.                   
+End.                   
+Exit Sub.                   
+End If.                   
+End Sub.                   
+Private Sub shape_Click().                   
+If shape.Text = "CIRCLE" Then.                   
+RADIUS.Visible = True.                   
+Label2.Visible = True.                   
+Label3.Visible = False.                   
+Label4.Visible = False.                   
+LENGTH.Visible = False.                   
+BREADTH.Visible = False.                   
+ElseIf shape.Text = "RECTANGLE" Then.                   
+RADIUS.Visible = False.                   
+Label2.Visible = False.                   
+Label3.Visible = True.                   
+Label4.Visible = True.                   
+LENGTH.Visible = True.                   
+BREADTH.Visible = True.                   
+End If.                   
+End Sub.                   
 
 
 
